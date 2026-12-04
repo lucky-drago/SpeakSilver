@@ -822,6 +822,40 @@ PartyMenu_PrintMessageOnWindow32 = 0x0207DAC4 | 1;
 
 SetStringAsPlaceholder = 0x0200BDF8 | 1;
 
+/*Streamed Audio*/
+/* implies arm function, 4 byte instructions no need for | 1*/
+/* If 2 byte instruction, then thumb mode, then need | 1. */
+/* Looks like they are all thumb functions */
+
+/*OS_Panic = ?, MI_CpuFill8 = ?*/
+OS_CreateThread = 0x020D1AD4;
+OS_WakeUpThreadDirect = 0x020D1F34;
+OS_InitMessageQueue = 0x020D2388;
+OS_SendMessage = 0x020D23B0;
+OS_ReceiveMessage = 0x020D2444;
+OS_Terminate = 0x020D3F48;
+
+SND_SetupChannelPcm = 0x020D52E8;
+SND_SetChannelVolume = 0x020D52A0;
+SND_LockChannel =   0x020D5240;
+SND_SetupAlarm =    0x020D5200; 
+SND_StartTimer =    0x020D5174;
+SND_StopTimer =     0x020D519C;
+
+NNS_SndSetMasterVolume = 0x020C7988;
+
+FS_InitFile =       0x020D7F98;
+FS_OpenFileFast =   0x020D8208;
+FS_ReadFile =       0x020D83CC;
+FS_SeekFile =       0x020D83DC;
+FS_CloseFile =      0x020D82C0;
+FS_FindArchive =    0x020D7958;
+
+DC_FlushRange =     0x020D2894;
+DC_InvalidateRange = 0x020D285C;
+
+MI_CpuFill8 =       0x020D4994;
+
 PrintUIntOnWindowWithGlyph = 0x0200CE7C | 1;
 ov15_021FE8C4 = 0x021FE8C4 | 1;
 PrintUIntOnWindow = 0x0200CDF0 | 1;
@@ -922,3 +956,24 @@ SetRoamerData = 0x0202DAB8 | 1;
 Roamers_GetRoamMonStats = 0x0202DA54 | 1;
 Roamer_GetLocation = 0x0202D9F8 | 1;
 ApplyRoamerLocation = 0x02067914 | 1;
+
+ov07_02232F60 = 0x02232F60 | 1;
+ov07_02233ECC = 0x02233ECC | 1;
+
+SpriteSystem_LoadCharResObjAtEndWithHardwareMappingType = 0x0200E188 | 1;
+GfGfxLoader_GetCharData = 0x020079BC | 1;
+Sprite_SetDrawFlag = 0x02024830 | 1;
+BattleSystem_GetPokepicManager = 0x0223A8D4 | 1;
+ov12_0223B750 = 0x0223B750 | 1;
+sub_0207294C = 0x0207294C | 1;
+sub_02017068 = 0x02017068 | 1;
+MapObjectManager_RestoreFromSave = 0x0205E648 | 1;
+Save_MapObjects_Get = 0x0203B9D0 | 1;
+
+Casino_AllocAtEnd = 0x0201AACC | 1;
+Casino_GetCoins = 0x02028EB4 | 1;
+Casino_GetOptions = 0x02028EA8 | 1;
+Casino_GetLuck = 0x02202378 | 1;
+Casino_LaunchVoltorbFlip = 0x0203FA38 | 1;
+Casino_LaunchApplication = 0x0203DFB4 | 1;
+Casino_SetupNativeScript = 0x0203FD58 | 1;
