@@ -177,7 +177,7 @@ struct MonBattleMusic PokemonBattleMusic[] =
     {.species = SPECIES_MARSHADOW,  .combo = ANIM_MUSIC_COMBO_AVE_MYTHICAL},
     {.species = SPECIES_ZERAORA,    .combo = ANIM_MUSIC_COMBO_AVE_MYTHICAL},
     {.species = SPECIES_ZARUDE,     .combo = ANIM_MUSIC_COMBO_AVE_MYTHICAL},
-    //Start Paradox
+    /*Start Paradox
     {.species = SPECIES_DUNSPARCE,   .combo = ANIM_MUSIC_COMBO_SUICUNE},
     {.species = SPECIES_SCREAM_TAIL,   .combo = ANIM_MUSIC_COMBO_PARADOX},
     {.species = SPECIES_BRUTE_BONNET,   .combo = ANIM_MUSIC_COMBO_PARADOX},
@@ -199,7 +199,7 @@ struct MonBattleMusic PokemonBattleMusic[] =
     {.species = SPECIES_IRON_CROWN,   .combo = ANIM_MUSIC_COMBO_PARADOX},
     {.species = SPECIES_IRON_BOULDER,   .combo = ANIM_MUSIC_COMBO_PARADOX},
     {.species = SPECIES_KORAIDON,  .combo = ANIM_MUSIC_COMBO_SWORDS},
-    {.species = SPECIES_MIRAIDON,  .combo = ANIM_MUSIC_COMBO_SWORDS},
+    {.species = SPECIES_MIRAIDON,  .combo = ANIM_MUSIC_COMBO_SWORDS},*/
 };
 
 struct TrainerMusic {
@@ -255,4 +255,3 @@ struct TrainerMusic sTrainerEncounterMusicParam[] = // cues which music sequence
         { .class = TRAINERCLASS_EXECUTIVE_PROTON, .music1 = SEQ_GS_EYE_ROCKET, .music2 = SEQ_GS_EYE_ROCKET },
         { .class = TRAINERCLASS_EXECUTIVE_PETREL, .music1 = SEQ_GS_EYE_ROCKET, .music2 = SEQ_GS_EYE_ROCKET },
     };
-#endif // EXPAND_MUSIC_TABLES
