@@ -262,7 +262,8 @@ def TryProcessConditionalCompilation(line: str, definesDict: dict, conditionals:
                 conditionals.insert(0, (condition[0], True))  # Invert old statement
             return True
     elif upperLine == '#ENDIF':
-        conditionals.pop(0)  # Remove first element (last pushed)
+        if (len(conditionals) > 0):
+            conditionals.pop(0)  # Remove first element (last pushed)
         return True
     else:
         for condition in conditionals:
